@@ -1,0 +1,19 @@
+/* Global resets & utilities */
+* { box-sizing: border-box; }
+
+/* Smooth section transitions */
+section {
+  transition: background-color 0.3s ease;
+}
+
+/* Remove default button styles in cards */
+button {
+  font-family: inherit;
+}
+
+/* Focus ring for accessibility */
+:focus-visible {
+  outline: 2px solid var(--accent-bright);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
